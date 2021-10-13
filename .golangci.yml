@@ -12,7 +12,6 @@ linters-settings:
     disabled-checks:
       - ifElseChain
       - commentFormatting
-      - emptyStringTest
       - exitAfterDefer
       - hugeParam
       - nestingReduce
