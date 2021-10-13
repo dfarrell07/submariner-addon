@@ -17,7 +17,6 @@ linters-settings:
       - emptyStringTest
       - exitAfterDefer
       - hugeParam
-      - nestingReduce
       - rangeValCopy
       - whyNoLint
   gocyclo:
