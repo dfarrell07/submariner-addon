@@ -11,9 +11,7 @@ linters-settings:
       - style
     disabled-checks:
       - ifElseChain
-      - unnamedResult
       - commentFormatting
-      - deferUnlambda
       - emptyStringTest
       - exitAfterDefer
       - hugeParam
