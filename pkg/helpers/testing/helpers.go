@@ -22,7 +22,7 @@ func (f fakeSyncContext) Queue() workqueue.RateLimitingInterface { return f.queu
 func (f fakeSyncContext) QueueKey() string                       { return f.key }
 func (f fakeSyncContext) Recorder() events.Recorder              { return f.recorder }
 
-func NewFakeSyncContext(t *testing.T, key string) *fakeSyncContext {
+func NewFakeSyncContext(t *testing.T, key string) *fakeSyncContext { //nolint:revive // This will go away when we move to Ginkgo
 	return &fakeSyncContext{
 		key:      key,
 		queue:    workqueue.NewRateLimitingQueue(workqueue.DefaultControllerRateLimiter()),

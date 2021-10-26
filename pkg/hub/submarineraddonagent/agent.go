@@ -75,8 +75,8 @@ type addOnAgent struct {
 }
 
 // NewAddOnAgent returns an instance of addOnAgent.
-func NewAddOnAgent(kubeClient kubernetes.Interface, recorder events.Recorder, agentImage string) *addOnAgent {
-	return &addOnAgent{
+func NewAddOnAgent(kubeClient kubernetes.Interface, recorder events.Recorder, agentImage string) *agent.AgentAddon {
+	return &agent.AgentAddon{
 		kubeClient: kubeClient,
 		recorder:   recorder,
 		agentImage: agentImage,
