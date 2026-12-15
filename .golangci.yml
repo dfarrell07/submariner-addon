@@ -39,7 +39,7 @@ linters:
     - gci
     # - gochecknoglobal # TODO: Do we want this?
     # - gochecknoinits # TODO: Do we want this?
-    # - gocognit # Actually runs revive linter
+    - gocognit # Actually runs revive linter
     - goconst
     - gocritic
     - gocyclo
